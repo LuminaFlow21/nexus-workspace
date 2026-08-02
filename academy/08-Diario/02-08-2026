@@ -1,0 +1,9 @@
+Data: 02/08/2026
+Volume: Vol 01 — Fundação
+O que fiz hoje:
+
+Configurei o Docker e o WSL2 no Windows.
+Aprendi a diferença entre Docker, Imagem, Container e Volume.
+Entendi o conceito de Pull Request, branches e Git Flow.
+Criei a branch feature/vol-01-fundacao no GitHub.
+fiz a instalação e configuração do git, python, docker e visual studio code.

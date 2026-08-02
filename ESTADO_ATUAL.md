@@ -76,9 +76,9 @@ Por favor, leia estes arquivos para entender o contexto:
 - ESTADO_ATUAL.md
 
 Estado atual:
-- Volume: VOL-00
-- Task: T-00.1.1
-- Subtask: ST-01
+- Volume: VOL-01
+- Task: T-01.2.2
+- Subtask: ST-07
 
 Preciso de ajuda com: [descreva o que precisa]
 ```

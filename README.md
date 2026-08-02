@@ -1,6 +1,6 @@
 ﻿# Nexus Workspace
 
-> Software SaaS Full Stack construído como projeto de aprendizado de Engenharia de Software.
+> Software SaaS Full Stack construído como projeto de aprendizado de Engenharia de Software. estudos feitos totalmente com IA.
 
 ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
 ![Stack](https://img.shields.io/badge/stack-Python%20%7C%20Django%20%7C%20React%20%7C%20PostgreSQL-blue)
