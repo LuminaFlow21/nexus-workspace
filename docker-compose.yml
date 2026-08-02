@@ -1,0 +1,9 @@
+﻿# Docker Compose — Desenvolvimento
+# Configuração completa será implementada no Vol 01
+
+version: '3.9'
+
+services:
+  # Configuração completa no Vol 01 - E01.5
+  placeholder:
+    image: hello-world
